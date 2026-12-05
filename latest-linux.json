@@ -1,0 +1,14 @@
+{
+  "version": "1.8.0",
+  "notes": "### Nouveautés\n- SXM PDF devient **Laurzya PDF** (vos signatures, tampons et réglages sont repris automatiquement).\n- Paquets Debian 13 (.deb) et Fedora 45 (.rpm).\n- Interface en français, English et español (boutons FR / EN / ES en haut à droite).\n- Bouton « Rechercher les mises à jour » en haut à droite ; mise à jour intégrée sous Linux.",
+  "notes_en": "### What's new\n- SXM PDF becomes **Laurzya PDF** (your signatures, stamps and settings are carried over automatically).\n- Debian 13 (.deb) and Fedora 45 (.rpm) packages.\n- Interface in French, English and Spanish (FR / EN / ES buttons at the top right).\n- “Check for updates” button at the top right; built-in updates on Linux.",
+  "notes_es": "### Novedades\n- SXM PDF pasa a llamarse **Laurzya PDF** (sus firmas, sellos y ajustes se recuperan automáticamente).\n- Paquetes para Debian 13 (.deb) y Fedora 45 (.rpm).\n- Interfaz en francés, inglés y español (botones FR / EN / ES arriba a la derecha).\n- Botón « Buscar actualizaciones » arriba a la derecha; actualización integrada en Linux.",
+  "deb": {
+    "file": "1.8.0/laurzya-pdf_1.8.0_amd64.deb",
+    "sha256": "46e8b0256ae501b50bb009c9c9b73e3193c3bb9e4527965ad46310d7bf4602e0"
+  },
+  "rpm": {
+    "file": "1.8.0/laurzya-pdf-1.8.0-1.x86_64.rpm",
+    "sha256": "47194ece709b05ad699e79c4684ecc03994184c8428bcd303e0873ebde268795"
+  }
+}
