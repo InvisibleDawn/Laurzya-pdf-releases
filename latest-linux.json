@@ -1,10 +1,10 @@
 {
-  "version": "1.9.0",
-  "notes": "### Nouveautés\n- **Alléger le PDF** (menu Outils) : une copie plus légère, sans perte ou en réduisant les images (utile pour les envois par mail).\n- **En-têtes, pieds de page et numéros de page** (« Page 3 / 12 », date, nom du fichier), avec aperçu.\n- **Numérotation Bates** (DOSSIER-0001, 0002…), qui continue d'un fichier à l'autre.\n- Les deux derniers sont aussi dans le traitement par lot et les profils.",
-  "notes_en": "### What's new\n- **Make the PDF lighter** (Tools menu): a lighter copy, lossless or with reduced images (handy for emailing).\n- **Headers, footers and page numbers** (“Page 3 / 12”, date, file name), with preview.\n- **Bates numbering** (FILE-0001, 0002…), continuing from one file to the next.\n- The last two are also in batch processing and profiles.",
-  "notes_es": "### Novedades\n- **Aligerar el PDF** (menú Herramientas): una copia más ligera, sin pérdida o reduciendo las imágenes (útil para enviar por correo).\n- **Encabezados, pies de página y números de página** («Página 3 / 12», fecha, nombre del archivo), con vista previa.\n- **Numeración Bates** (EXPEDIENTE-0001, 0002…), que continúa de un archivo al siguiente.\n- Los dos últimos también están en el procesamiento por lotes y en los perfiles.",
+  "version": "1.9.1",
+  "notes": "### Nouveautés\n- Nouveau bouton Contact : ouvre ta messagerie sur un message pour contact@laurzya.com.",
+  "notes_en": "### What’s new\n- New Contact button: opens your mail app on a new message to contact@laurzya.com.",
+  "notes_es": "### Novedades\n- Nuevo botón Contacto: abre tu correo con un mensaje nuevo para contact@laurzya.com.",
   "deb": {
-    "file": "1.9.0/laurzya-pdf_1.9.0_amd64.deb",
-    "sha256": "10a6057a26cc03b17cb79ffac54242884d0c7fedddd101d08912a3e06d48ca8d"
+    "file": "1.9.1/laurzya-pdf_1.9.1_amd64.deb",
+    "sha256": "dd338327c154250892d8e4314f2d4cb9f5b78b8bc010f405c438c8ebb7367ac7"
   }
 }
