@@ -1,14 +1,10 @@
 {
-  "version": "1.8.0",
-  "notes": "### Nouveautés\n- SXM PDF devient **Laurzya PDF** (vos signatures, tampons et réglages sont repris automatiquement).\n- Paquets Debian 13 (.deb) et Fedora 45 (.rpm).\n- Interface en français, English et español (boutons FR / EN / ES en haut à droite).\n- Bouton « Rechercher les mises à jour » en haut à droite ; mise à jour intégrée sous Linux.",
-  "notes_en": "### What's new\n- SXM PDF becomes **Laurzya PDF** (your signatures, stamps and settings are carried over automatically).\n- Debian 13 (.deb) and Fedora 45 (.rpm) packages.\n- Interface in French, English and Spanish (FR / EN / ES buttons at the top right).\n- “Check for updates” button at the top right; built-in updates on Linux.",
-  "notes_es": "### Novedades\n- SXM PDF pasa a llamarse **Laurzya PDF** (sus firmas, sellos y ajustes se recuperan automáticamente).\n- Paquetes para Debian 13 (.deb) y Fedora 45 (.rpm).\n- Interfaz en francés, inglés y español (botones FR / EN / ES arriba a la derecha).\n- Botón « Buscar actualizaciones » arriba a la derecha; actualización integrada en Linux.",
+  "version": "1.9.0",
+  "notes": "### Nouveautés\n- **Alléger le PDF** (menu Outils) : une copie plus légère, sans perte ou en réduisant les images (utile pour les envois par mail).\n- **En-têtes, pieds de page et numéros de page** (« Page 3 / 12 », date, nom du fichier), avec aperçu.\n- **Numérotation Bates** (DOSSIER-0001, 0002…), qui continue d'un fichier à l'autre.\n- Les deux derniers sont aussi dans le traitement par lot et les profils.",
+  "notes_en": "### What's new\n- **Make the PDF lighter** (Tools menu): a lighter copy, lossless or with reduced images (handy for emailing).\n- **Headers, footers and page numbers** (“Page 3 / 12”, date, file name), with preview.\n- **Bates numbering** (FILE-0001, 0002…), continuing from one file to the next.\n- The last two are also in batch processing and profiles.",
+  "notes_es": "### Novedades\n- **Aligerar el PDF** (menú Herramientas): una copia más ligera, sin pérdida o reduciendo las imágenes (útil para enviar por correo).\n- **Encabezados, pies de página y números de página** («Página 3 / 12», fecha, nombre del archivo), con vista previa.\n- **Numeración Bates** (EXPEDIENTE-0001, 0002…), que continúa de un archivo al siguiente.\n- Los dos últimos también están en el procesamiento por lotes y en los perfiles.",
   "deb": {
-    "file": "1.8.0/laurzya-pdf_1.8.0_amd64.deb",
-    "sha256": "46e8b0256ae501b50bb009c9c9b73e3193c3bb9e4527965ad46310d7bf4602e0"
-  },
-  "rpm": {
-    "file": "1.8.0/laurzya-pdf-1.8.0-1.x86_64.rpm",
-    "sha256": "47194ece709b05ad699e79c4684ecc03994184c8428bcd303e0873ebde268795"
+    "file": "1.9.0/laurzya-pdf_1.9.0_amd64.deb",
+    "sha256": "10a6057a26cc03b17cb79ffac54242884d0c7fedddd101d08912a3e06d48ca8d"
   }
 }

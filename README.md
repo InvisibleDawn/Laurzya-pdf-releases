@@ -3,7 +3,7 @@
 Lire, annoter, signer, convertir et capturer vos PDF, 100 % hors ligne — gamme [Laurzya](https://laurzya.com).
 Debian et Fedora (Windows et macOS : voir l'onglet Releases).
 
-Dernière version : **1.8.0** (français, English, español). L'application se met ensuite à jour toute seule.
+Dernière version : **1.9.0** (français, English, español). L'application se met ensuite à jour toute seule.
 
 **Debian / Laurzya Linux**
 ```
