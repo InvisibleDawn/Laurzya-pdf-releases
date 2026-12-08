@@ -1,10 +1,10 @@
 {
-  "version": "1.10.0",
-  "notes": "### Nouveautés\n- Capture complète : zone rectangulaire, forme libre, fenêtre, plein écran, délai 3/5/10 s.\n- Éditeur : stylo et gomme en plus.\n- Vidéo de l'écran (MP4) avec une petite barre pour arrêter. ffmpeg s'installe automatiquement.",
-  "notes_en": "### What’s new\n- Full screenshot tool: rectangle, freeform, window, full screen, 3/5/10 s delay.\n- Editor: pen and eraser added.\n- Screen video recording (MP4) with a small stop bar. ffmpeg is installed automatically.",
-  "notes_es": "### Novedades\n- Captura completa: zona rectangular, forma libre, ventana, pantalla completa, retardo de 3/5/10 s.\n- Editor: se añaden lápiz y borrador.\n- Grabación de vídeo de la pantalla (MP4) con una pequeña barra para detenerla. ffmpeg se instala automáticamente.",
+  "version": "1.11.0",
+  "notes": "### Nouveautés\n- Somme des nombres sélectionnés : sélectionne des montants avec la souris, une barre en bas affiche la somme, la moyenne, le min et le max (bouton « Copier la somme »). À activer ou désactiver dans le menu ⋯.",
+  "notes_en": "### What’s new\n- Sum of selected numbers: select amounts with the mouse and a bar at the bottom shows the sum, average, min and max (\"Copy the sum\" button). Turn it on or off in the ⋯ menu.",
+  "notes_es": "### Novedades\n- Suma de los números seleccionados: selecciona importes con el ratón y una barra inferior muestra la suma, el promedio, el mínimo y el máximo (botón «Copiar la suma»). Se activa o desactiva en el menú ⋯.",
   "deb": {
-    "file": "1.10.0/laurzya-pdf_1.10.0_amd64.deb",
-    "sha256": "90800520f29f70dfe4ffdb655e9f8a6002e7be54622890867e2a725698add5d8"
+    "file": "1.11.0/laurzya-pdf_1.11.0_amd64.deb",
+    "sha256": "824b4e324c5e33e75e3e4ddc0d076c47b5c1444afe8794fa58d85b8300c47cad"
   }
 }
