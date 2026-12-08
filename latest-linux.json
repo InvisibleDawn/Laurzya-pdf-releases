@@ -1,10 +1,10 @@
 {
-  "version": "1.9.2",
-  "notes": "### Nouveautés\n- Le bouton Contact devient une icône enveloppe à côté du bouton des mises à jour.",
-  "notes_en": "### What’s new\n- The Contact button is now an envelope icon next to the update button.",
-  "notes_es": "### Novedades\n- El botón Contacto es ahora un icono de sobre junto al botón de actualizaciones.",
+  "version": "1.10.0",
+  "notes": "### Nouveautés\n- Capture complète : zone rectangulaire, forme libre, fenêtre, plein écran, délai 3/5/10 s.\n- Éditeur : stylo et gomme en plus.\n- Vidéo de l'écran (MP4) avec une petite barre pour arrêter. ffmpeg s'installe automatiquement.",
+  "notes_en": "### What’s new\n- Full screenshot tool: rectangle, freeform, window, full screen, 3/5/10 s delay.\n- Editor: pen and eraser added.\n- Screen video recording (MP4) with a small stop bar. ffmpeg is installed automatically.",
+  "notes_es": "### Novedades\n- Captura completa: zona rectangular, forma libre, ventana, pantalla completa, retardo de 3/5/10 s.\n- Editor: se añaden lápiz y borrador.\n- Grabación de vídeo de la pantalla (MP4) con una pequeña barra para detenerla. ffmpeg se instala automáticamente.",
   "deb": {
-    "file": "1.9.2/laurzya-pdf_1.9.2_amd64.deb",
-    "sha256": "14462cbead4f3fa5a0252dbbd277fd4dac177fbfa28d6e8c93819d8bc46e257f"
+    "file": "1.10.0/laurzya-pdf_1.10.0_amd64.deb",
+    "sha256": "90800520f29f70dfe4ffdb655e9f8a6002e7be54622890867e2a725698add5d8"
   }
 }
