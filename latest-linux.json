@@ -1,10 +1,10 @@
 {
-  "version": "1.11.0",
-  "notes": "### Nouveautés\n- Somme des nombres sélectionnés : sélectionne des montants avec la souris, une barre en bas affiche la somme, la moyenne, le min et le max (bouton « Copier la somme »). À activer ou désactiver dans le menu ⋯.",
-  "notes_en": "### What’s new\n- Sum of selected numbers: select amounts with the mouse and a bar at the bottom shows the sum, average, min and max (\"Copy the sum\" button). Turn it on or off in the ⋯ menu.",
-  "notes_es": "### Novedades\n- Suma de los números seleccionados: selecciona importes con el ratón y una barra inferior muestra la suma, el promedio, el mínimo y el máximo (botón «Copiar la suma»). Se activa o desactiva en el menú ⋯.",
+  "version": "1.12.0",
+  "notes": "### Nouveautés\n- Derniers fichiers ouverts : les 3 derniers PDF s'affichent sur l'accueil et en haut du menu ⋯ (« Fichiers récents »).",
+  "notes_en": "### What’s new\n- Recent files: the last 3 PDFs you opened are shown on the home page and at the top of the ⋯ menu (\"Recent files\").",
+  "notes_es": "### Novedades\n- Archivos recientes: los 3 últimos PDF abiertos aparecen en el inicio y al principio del menú ⋯ («Archivos recientes»).",
   "deb": {
-    "file": "1.11.0/laurzya-pdf_1.11.0_amd64.deb",
-    "sha256": "824b4e324c5e33e75e3e4ddc0d076c47b5c1444afe8794fa58d85b8300c47cad"
+    "file": "1.12.0/laurzya-pdf_1.12.0_amd64.deb",
+    "sha256": "e6e99acc0161216f9e53d7760a186126136dabfae8d904bfdc3c34947a55baa9"
   }
 }
