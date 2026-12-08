@@ -1,10 +1,10 @@
 {
-  "version": "1.12.0",
-  "notes": "### Nouveautés\n- Derniers fichiers ouverts : les 3 derniers PDF s'affichent sur l'accueil et en haut du menu ⋯ (« Fichiers récents »).",
-  "notes_en": "### What’s new\n- Recent files: the last 3 PDFs you opened are shown on the home page and at the top of the ⋯ menu (\"Recent files\").",
-  "notes_es": "### Novedades\n- Archivos recientes: los 3 últimos PDF abiertos aparecen en el inicio y al principio del menú ⋯ («Archivos recientes»).",
+  "version": "1.12.1",
+  "notes": "### Nouveautés\n- Correction : les boutons « Alléger le PDF » et « En-têtes / Bates » étaient invisibles dans les onglets Outils, Pages et Signer.\n- Nouvelle carte « Alléger le PDF » sur l'accueil.\n- Derniers fichiers ouverts sur l'accueil.",
+  "notes_en": "### What's new\n- Fix: the \"Make the PDF lighter\" and \"Headers / Bates\" buttons were invisible in the Tools, Pages and Sign tabs.\n- New \"Make the PDF lighter\" card on the home screen.\n- Recent files on the home screen.",
+  "notes_es": "### Novedades\n- Corrección: los botones « Aligerar el PDF » y « Encabezados / Bates » eran invisibles en las pestañas Herramientas, Páginas y Firmar.\n- Nueva tarjeta « Aligerar el PDF » en la pantalla de inicio.\n- Archivos recientes en la pantalla de inicio.",
   "deb": {
-    "file": "1.12.0/laurzya-pdf_1.12.0_amd64.deb",
-    "sha256": "e6e99acc0161216f9e53d7760a186126136dabfae8d904bfdc3c34947a55baa9"
+    "file": "1.12.1/laurzya-pdf_1.12.1_amd64.deb",
+    "sha256": "2dd86d8b37dc663d7aa4b4cadba066bb9cdba06717baee54e997fe8e6ea587f8"
   }
 }
